@@ -4,16 +4,11 @@
 **Fusion 360**으로 모델링하고 **FDM 3D 프린터**로 출력한다.
 
 ## 폴더 구성
-| 폴더 | 내용 |
+| 폴더 | 설명 |
 |---|---|
-| [`esp32-chess-computer/`](esp32-chess-computer) | ESP32 체스 컴퓨터에 쓰인 출력물 |
+| [`esp32-chess-computer/`](esp32-chess-computer) | [ESP32 체스 컴퓨터](https://github.com/Dchat26/esp32-chess-computer)에 쓰인 부품 (그리드 보드, 인코더 어댑터, 노브 등) |
 | [`management/`](management) | 프린터·필라멘트 관리와 작업 공간 정리용 모델 |
 | [`misc/`](misc) | 그 밖의 개인 작업 |
-
-## 프로젝트
-| 프로젝트 | 출력물 | 코드 저장소 |
-|---|---|---|
-| [ESP32 Chess Computer](esp32-chess-computer) | 그리드 보드, 인코더 어댑터, 스페이서, 노브 (계속 추가) | [esp32-chess-computer](https://github.com/Dchat26/esp32-chess-computer) |
 
 ## 파일 형식
 | 형식 | 용도 |
