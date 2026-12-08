@@ -14,7 +14,6 @@
 | 프로젝트 | 출력물 | 코드 저장소 |
 |---|---|---|
 | [ESP32 Chess Computer](esp32-chess-computer) | 노브, 스페이서, 인코더 어댑터, 그리드 보드 | [esp32-chess-computer](https://github.com/Dchat26/esp32-chess-computer) |
-| ESP32 Smart Room Monitor | 케이스 (예정) | [esp32-smart-room-monitor](https://github.com/Dchat26/esp32-smart-room-monitor) |
 
 ## esp32-chess-computer
 ![인코더 고정](esp32-chess-computer/images/encoder-mount.jpg)
