@@ -6,15 +6,37 @@
 ## 폴더 구성
 | 폴더 | 내용 |
 |---|---|
-| `<프로젝트 이름>/` | 개인 프로젝트에 쓰인 출력물 (예정: ESP32 체스 컴퓨터, 스마트룸 모니터) |
+| [`esp32-chess-computer/`](esp32-chess-computer) | ESP32 체스 컴퓨터의 인코더 고정 부품 |
 | [`management/`](management) | 프린터·필라멘트 관리와 작업 공간 정리용 모델 |
 | [`misc/`](misc) | 그 밖의 개인 작업 |
 
 ## 프로젝트
 | 프로젝트 | 출력물 | 코드 저장소 |
 |---|---|---|
-| ESP32 Chess Computer | 인코더 노브, 부품 고정판 (진행 중) | [esp32-chess-computer](https://github.com/Dchat26/esp32-chess-computer) |
+| [ESP32 Chess Computer](esp32-chess-computer) | 노브, 스페이서, 인코더 어댑터, 그리드 보드 | [esp32-chess-computer](https://github.com/Dchat26/esp32-chess-computer) |
 | ESP32 Smart Room Monitor | 케이스 (예정) | [esp32-smart-room-monitor](https://github.com/Dchat26/esp32-smart-room-monitor) |
+
+## esp32-chess-computer
+![인코더 고정](esp32-chess-computer/images/encoder-mount.jpg)
+
+로터리 인코더를 브레드보드에 꽂으면 누를 때마다 들썩여서, 부품을 고정하는 출력물을 설계했다.
+위에서부터 이 순서로 쌓인다.
+```
+노브          ← 인코더 축에 끼움
+인코더 (KY-040)
+스페이서      ← 모듈 뒷면 납땜부가 닿지 않게 띄움
+인코더 어댑터 ← 모듈 구멍(M2.5, 간격 13.9mm) ↔ 그리드 격자
+그리드 보드   ← 격자 구멍 + M3 인서트, 모듈마다 어댑터만 바꿔 재사용
+```
+
+| 부품 | 3MF | STL | STEP |
+|---|---|---|---|
+| 노브 | [3mf](esp32-chess-computer/3mf-format/encoder_nobe.3mf) | [stl](esp32-chess-computer/stl-format/encoder_nobe.stl) | [step](esp32-chess-computer/step-format/encoder_nobe.step) |
+| 스페이서 | [3mf](esp32-chess-computer/3mf-format/adapter_spacer.3mf) | - | - |
+| 인코더 어댑터 | [3mf](esp32-chess-computer/3mf-format/encoder_adapter.3mf) | [stl](esp32-chess-computer/stl-format/encoder_adapter.stl) | [step](esp32-chess-computer/step-format/encoder_adapter.step) |
+| 그리드 보드 | [3mf](esp32-chess-computer/3mf-format/grid_board.3mf) | - | - |
+
+자세한 설계 기록: [esp32-chess-computer/README.md](esp32-chess-computer)
 
 ## management
 | 모델 | 설명 |
