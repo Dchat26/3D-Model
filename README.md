@@ -6,7 +6,7 @@
 ## 폴더 구성
 | 폴더 | 내용 |
 |---|---|
-| [`esp32-chess-computer/`](esp32-chess-computer) | ESP32 체스 컴퓨터의 인코더 고정 부품 |
+| [`esp32-chess-computer/`](esp32-chess-computer) | ESP32 체스 컴퓨터 프로젝트 부품 |
 | [`management/`](management) | 프린터·필라멘트 관리와 작업 공간 정리용 모델 |
 | [`misc/`](misc) | 그 밖의 개인 작업 |
 
