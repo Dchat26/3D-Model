@@ -10,8 +10,9 @@ Fusion 360으로 설계하고 FDM 프린터로 출력한다. 프로젝트가 진
 | 인코더 어댑터 | 인코더 모듈 ↔ 그리드 보드 | [3mf](3mf-format/encoder_adapter.3mf) | [stl](stl-format/encoder_adapter.stl) | [step](step-format/encoder_adapter.step) | 06단계 |
 | 스페이서 | 모듈과 어댑터 사이 간격 | [3mf](3mf-format/adapter_spacer.3mf) | - | - | 06단계 |
 | 노브 | 로터리 인코더 손잡이 | [3mf](3mf-format/encoder_nobe.3mf) | [stl](stl-format/encoder_nobe.stl) | [step](step-format/encoder_nobe.step) | 06단계 |
-| ESP32 어댑터 | ESP32 DevKit(30핀) ↔ 그리드 보드 | [3mf](3mf-format/esp32_adapter.3mf) | [stl](stl-format/esp32_adapterr.stl) | [step](step-format/esp32_adapter.step) | 06단계 |
+| ESP32 어댑터 | ESP32 DevKit(30핀) ↔ 그리드 보드 | [3mf](3mf-format/esp32_adapter.3mf) | [stl](stl-format/esp32_adapter.stl) | [step](step-format/esp32_adapter.step) | 06단계 |
 | TFT 어댑터 | 1.8" TFT 모듈 ↔ 그리드 보드 | [3mf](3mf-format/tft_adapter.3mf) | [stl](stl-format/tft_adapter.stl) | [step](step-format/tft_adapter.step) | 06단계 |
+| OLED 어댑터 | 0.96" OLED(SSD1306) ↔ 그리드 보드 | [3mf](3mf-format/oled_adapter.3mf) | [stl](stl-format/oled_adapter.stl) | [step](step-format/oled_adapter.step) | 07단계 |
 
 - `.3mf`: 출력 설정 포함, 슬라이서에서 바로 출력
 - `.stl`: GitHub에서 3D 미리보기 가능
@@ -24,12 +25,13 @@ Fusion 360으로 설계하고 FDM 프린터로 출력한다. 프로젝트가 진
 
 ---
 
-## 조립: 전체 배치 (06단계)
-![그리드 보드 배치](images/grid-layout.jpg)
+## 조립: 전체 배치 (06~07단계)
+![그리드 보드 배치 (OLED 추가)](images/grid-layout-oled.jpg)
 
-ESP32, TFT, 로터리 인코더를 각각의 어댑터로 그리드 보드 한 장에 고정했다. 브레드보드에서 옮기면서 **선이 흔들려 접촉이 끊기는 문제가 줄었고**, 기기 형태로 다룰 수 있게 됐다.
+ESP32, TFT, 로터리 인코더(06단계)와 OLED(07단계)를 각각의 어댑터로 그리드 보드 한 장에 고정했다. 브레드보드에서 옮기면서 **선이 흔들려 접촉이 끊기는 문제가 줄었고**, 기기 형태로 다룰 수 있게 됐다.
 - TFT는 금색 연결 띠(FPC)가 **아래쪽**에 오도록 달았다. 점퍼선이 띠를 누르거나 당기지 않게 하기 위해서다. 화면 방향은 코드(`setRotation`)로 맞춘다.
-- 남은 빈 공간은 OLED(07단계)와 취소 버튼 자리로 쓴다.
+- OLED는 07단계에서 같은 방식(어댑터 하나 추가)으로 붙였다. 범용 베이스 덕분에 **새 부품마다 어댑터 하나만** 설계하면 됐다.
+- 아직 취소 버튼만 브레드보드에 남아 있다.
 
 ---
 
